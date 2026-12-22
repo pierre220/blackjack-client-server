@@ -16,4 +16,4 @@ The server listens on port 3005, on the same computer only.
 ## Limitations
 - Double Down is not implemented, and Split only shows the hand total.
 - Each client keeps its own deck.
-- Uses `BinaryFormatter`, which is unsafe with untrusted data.
+
